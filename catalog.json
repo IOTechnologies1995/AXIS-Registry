@@ -1,0 +1,1375 @@
+{
+  "schemaVersion": 1,
+  "owner": "IOTechnologies1995",
+  "syncedAtMillis": 1795989471942,
+  "apps": [
+    {
+      "repoId": 1476107392,
+      "name": "AXIS",
+      "displayName": "AXIS",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "SL8 App Store",
+      "repoUrl": "https://github.com/IOTechnologies1995/AXIS",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T21:50:37Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462693144,
+          "tagName": "alpha-46314251221-1",
+          "title": "AXIS Alpha 4",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T21:50:37Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/AXIS/releases/tag/alpha-46314251221-1",
+          "apkAssets": [
+            {
+              "id": 810014528,
+              "fileName": "AXIS.apk",
+              "sizeBytes": 21872602,
+              "downloadCount": 0,
+              "downloadUrl": "https://github.com/IOTechnologies1995/AXIS/releases/download/alpha-46314251221-1/AXIS.apk",
+              "updatedAt": "2026-11-29T21:50:37Z"
+            }
+          ]
+        },
+        {
+          "id": 462543206,
+          "tagName": "alpha-46291611911-1",
+          "title": "AXIS Alpha 3",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T17:49:28Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/AXIS/releases/tag/alpha-46291611911-1",
+          "apkAssets": [
+            {
+              "id": 809294080,
+              "fileName": "AXIS.apk",
+              "sizeBytes": 21872602,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/AXIS/releases/download/alpha-46291611911-1/AXIS.apk",
+              "updatedAt": "2026-11-29T17:49:27Z"
+            }
+          ]
+        },
+        {
+          "id": 461954698,
+          "tagName": "alpha-46204737876-1",
+          "title": "AXIS Alpha 2",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:09:51Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/AXIS/releases/tag/alpha-46204737876-1",
+          "apkAssets": [
+            {
+              "id": 806463722,
+              "fileName": "AXIS.apk",
+              "sizeBytes": 21798298,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/AXIS/releases/download/alpha-46204737876-1/AXIS.apk",
+              "updatedAt": "2026-11-29T00:09:50Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1477067682,
+      "name": "STRMCHSR",
+      "displayName": "STRMCHSR",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Weather App for Storm Tracking",
+      "repoUrl": "https://github.com/IOTechnologies1995/STRMCHSR",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T21:46:11Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462690494,
+          "tagName": "alpha-46313842107-1",
+          "title": "STRMCHSR Alpha 2",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T21:46:11Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/tag/alpha-46313842107-1",
+          "apkAssets": [
+            {
+              "id": 810002758,
+              "fileName": "STRMCHSR.apk",
+              "sizeBytes": 24336329,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/download/alpha-46313842107-1/STRMCHSR.apk",
+              "updatedAt": "2026-11-29T21:46:11Z"
+            }
+          ]
+        },
+        {
+          "id": 462678548,
+          "tagName": "alpha-46311643255-1",
+          "title": "STRMCHSR Alpha 1",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T21:25:37Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/tag/alpha-46311643255-1",
+          "apkAssets": [
+            {
+              "id": 809945931,
+              "fileName": "STRMCHSR.apk",
+              "sizeBytes": 24303561,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/download/alpha-46311643255-1/STRMCHSR.apk",
+              "updatedAt": "2026-11-29T21:25:37Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1463503769,
+      "name": "SOLACE",
+      "displayName": "SOLACE",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "SL8 AI Assistant",
+      "repoUrl": "https://github.com/IOTechnologies1995/SOLACE",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T21:20:36Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462675521,
+          "tagName": "alpha-46311480500-1",
+          "title": "SOLACE Alpha 2",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T21:20:36Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SOLACE/releases/tag/alpha-46311480500-1",
+          "apkAssets": [
+            {
+              "id": 809930907,
+              "fileName": "SOLACE.apk",
+              "sizeBytes": 22406315,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SOLACE/releases/download/alpha-46311480500-1/SOLACE.apk",
+              "updatedAt": "2026-11-29T21:20:36Z"
+            }
+          ]
+        },
+        {
+          "id": 462667478,
+          "tagName": "alpha-46310016880-1",
+          "title": "SOLACE Alpha 1",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T21:07:23Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SOLACE/releases/tag/alpha-46310016880-1",
+          "apkAssets": [
+            {
+              "id": 809890218,
+              "fileName": "SOLACE.apk",
+              "sizeBytes": 22403303,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SOLACE/releases/download/alpha-46310016880-1/SOLACE.apk",
+              "updatedAt": "2026-11-29T21:07:23Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1462702237,
+      "name": "NetCom",
+      "displayName": "NetCom",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "SL8 Browser",
+      "repoUrl": "https://github.com/IOTechnologies1995/NetCom",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T20:36:08Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462648716,
+          "tagName": "alpha-46307303908-1",
+          "title": "NetCom Alpha 5",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T20:36:09Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/NetCom/releases/tag/alpha-46307303908-1",
+          "apkAssets": [
+            {
+              "id": 809797085,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 19443307,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/NetCom/releases/download/alpha-46307303908-1/app-debug.apk",
+              "updatedAt": "2026-11-29T20:36:08Z"
+            }
+          ]
+        },
+        {
+          "id": 461961356,
+          "tagName": "alpha-46206145375-1",
+          "title": "NetCom Alpha 4",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:24:11Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/NetCom/releases/tag/alpha-46206145375-1",
+          "apkAssets": [
+            {
+              "id": 806499289,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 19310554,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/NetCom/releases/download/alpha-46206145375-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:24:10Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1460820784,
+      "name": "SignalRadar",
+      "displayName": "SignalRadar",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Signal Tracker",
+      "repoUrl": "https://github.com/IOTechnologies1995/SignalRadar",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T20:14:51Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462635483,
+          "tagName": "alpha-46305252432-1",
+          "title": "SignalRadar Alpha 8",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T20:14:51Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SignalRadar/releases/tag/alpha-46305252432-1",
+          "apkAssets": [
+            {
+              "id": 809732527,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 18164951,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SignalRadar/releases/download/alpha-46305252432-1/app-debug.apk",
+              "updatedAt": "2026-11-29T20:14:50Z"
+            }
+          ]
+        },
+        {
+          "id": 461962778,
+          "tagName": "alpha-46206120051-1",
+          "title": "SignalRadar Alpha 7",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:27:13Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SignalRadar/releases/tag/alpha-46206120051-1",
+          "apkAssets": [
+            {
+              "id": 806505610,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 18129237,
+              "downloadCount": 5,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SignalRadar/releases/download/alpha-46206120051-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:27:12Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1460811366,
+      "name": "LNS",
+      "displayName": "LNS",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "SL8 Camera App",
+      "repoUrl": "https://github.com/IOTechnologies1995/LNS",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T20:01:32Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462627225,
+          "tagName": "alpha-46303993086-1",
+          "title": "LNS Alpha 10",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T20:01:32Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/LNS/releases/tag/alpha-46303993086-1",
+          "apkAssets": [
+            {
+              "id": 809688328,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 43043871,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/LNS/releases/download/alpha-46303993086-1/app-debug.apk",
+              "updatedAt": "2026-11-29T20:01:31Z"
+            }
+          ]
+        },
+        {
+          "id": 461962796,
+          "tagName": "alpha-46206140187-1",
+          "title": "LNS Alpha 9",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:27:16Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/LNS/releases/tag/alpha-46206140187-1",
+          "apkAssets": [
+            {
+              "id": 806505686,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 43043871,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/LNS/releases/download/alpha-46206140187-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:27:15Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1476154022,
+      "name": "BIBLIOFile",
+      "displayName": "BIBLIOFile",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Book Catalogue Software",
+      "repoUrl": "https://github.com/IOTechnologies1995/BIBLIOFile",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T19:04:33Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462590430,
+          "tagName": "alpha-46298519808-1",
+          "title": "BIBLIOFile Alpha 4",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T19:04:33Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/BIBLIOFile/releases/tag/alpha-46298519808-1",
+          "apkAssets": [
+            {
+              "id": 809518005,
+              "fileName": "BIBLIOFile.apk",
+              "sizeBytes": 52388243,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/BIBLIOFile/releases/download/alpha-46298519808-1/BIBLIOFile.apk",
+              "updatedAt": "2026-11-29T19:04:32Z"
+            }
+          ]
+        },
+        {
+          "id": 462016933,
+          "tagName": "alpha-46215790229-1",
+          "title": "BIBLIOFile Alpha 3",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T02:27:18Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/BIBLIOFile/releases/tag/alpha-46215790229-1",
+          "apkAssets": [
+            {
+              "id": 806789344,
+              "fileName": "BIBLIOFile.apk",
+              "sizeBytes": 29219077,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/BIBLIOFile/releases/download/alpha-46215790229-1/BIBLIOFile.apk",
+              "updatedAt": "2026-11-29T02:27:17Z"
+            }
+          ]
+        },
+        {
+          "id": 462007497,
+          "tagName": "alpha-46214085948-1",
+          "title": "BIBLIOFile Alpha 2",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T02:06:11Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/BIBLIOFile/releases/tag/alpha-46214085948-1",
+          "apkAssets": [
+            {
+              "id": 806741742,
+              "fileName": "BIBLIOFile.apk",
+              "sizeBytes": 29219077,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/BIBLIOFile/releases/download/alpha-46214085948-1/BIBLIOFile.apk",
+              "updatedAt": "2026-11-29T02:06:11Z"
+            }
+          ]
+        },
+        {
+          "id": 462008125,
+          "tagName": "alpha-46213035760-3",
+          "title": "BIBLIOFile Alpha 1",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T02:07:45Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/BIBLIOFile/releases/tag/alpha-46213035760-3",
+          "apkAssets": [
+            {
+              "id": 806745714,
+              "fileName": "BIBLIOFile.apk",
+              "sizeBytes": 29219077,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/BIBLIOFile/releases/download/alpha-46213035760-3/BIBLIOFile.apk",
+              "updatedAt": "2026-11-29T02:07:44Z"
+            }
+          ]
+        },
+        {
+          "id": 462004618,
+          "tagName": "alpha-46213035760-2",
+          "title": "BIBLIOFile Alpha 1",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T01:59:54Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/BIBLIOFile/releases/tag/alpha-46213035760-2",
+          "apkAssets": [
+            {
+              "id": 806728386,
+              "fileName": "BIBLIOFile.apk",
+              "sizeBytes": 29219077,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/BIBLIOFile/releases/download/alpha-46213035760-2/BIBLIOFile.apk",
+              "updatedAt": "2026-11-29T01:59:53Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1462135347,
+      "name": "MoodTrax",
+      "displayName": "MoodTrax",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Mood based music curator",
+      "repoUrl": "https://github.com/IOTechnologies1995/MoodTrax",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T07:39:16Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462153240,
+          "tagName": "alpha-46238784943-1",
+          "title": "MoodTrax Alpha 6",
+          "changelog": "Experimental debug APK with configured persistent signing.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T07:39:16Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/tag/alpha-46238784943-1",
+          "apkAssets": [
+            {
+              "id": 807527637,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 30010188,
+              "downloadCount": 3,
+              "downloadUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/download/alpha-46238784943-1/app-debug.apk",
+              "updatedAt": "2026-11-29T07:39:15Z"
+            }
+          ]
+        },
+        {
+          "id": 462040877,
+          "tagName": "alpha-46219893228-1",
+          "title": "MoodTrax Alpha 5",
+          "changelog": "Experimental debug APK with configured persistent signing.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T03:22:06Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/tag/alpha-46219893228-1",
+          "apkAssets": [
+            {
+              "id": 806932625,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 30568641,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/download/alpha-46219893228-1/app-debug.apk",
+              "updatedAt": "2026-11-29T03:22:05Z"
+            }
+          ]
+        },
+        {
+          "id": 461963084,
+          "tagName": "alpha-46206111387-1",
+          "title": "MoodTrax Alpha 4",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:27:52Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/tag/alpha-46206111387-1",
+          "apkAssets": [
+            {
+              "id": 806507100,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 30565633,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/download/alpha-46206111387-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:27:52Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1471645866,
+      "name": "Flashback",
+      "displayName": "Flashback",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Temporal Camera",
+      "repoUrl": "https://github.com/IOTechnologies1995/Flashback",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T05:28:46Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462095577,
+          "tagName": "alpha-46229108059-1",
+          "title": "Flashback Alpha 3",
+          "changelog": "Experimental debug APK with configured persistent signing.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T05:28:46Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/Flashback/releases/tag/alpha-46229108059-1",
+          "apkAssets": [
+            {
+              "id": 807225368,
+              "fileName": "Flashback.apk",
+              "sizeBytes": 27888058,
+              "downloadCount": 3,
+              "downloadUrl": "https://github.com/IOTechnologies1995/Flashback/releases/download/alpha-46229108059-1/Flashback.apk",
+              "updatedAt": "2026-11-29T05:28:46Z"
+            }
+          ]
+        },
+        {
+          "id": 461963184,
+          "tagName": "alpha-46206187492-1",
+          "title": "Flashback Alpha 1",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:28:06Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/Flashback/releases/tag/alpha-46206187492-1",
+          "apkAssets": [
+            {
+              "id": 806507753,
+              "fileName": "Flashback.apk",
+              "sizeBytes": 27885082,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/Flashback/releases/download/alpha-46206187492-1/Flashback.apk",
+              "updatedAt": "2026-11-29T00:28:05Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1463161759,
+      "name": "TRVLGuide",
+      "displayName": "TRVLGuide",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Travel Compaion",
+      "repoUrl": "https://github.com/IOTechnologies1995/TRVLGuide",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T05:11:46Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462088596,
+          "tagName": "alpha-46227837658-1",
+          "title": "TRVLGuide Alpha 3",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T05:11:47Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/TRVLGuide/releases/tag/alpha-46227837658-1",
+          "apkAssets": [
+            {
+              "id": 807185946,
+              "fileName": "TRVLGuide.apk",
+              "sizeBytes": 28084781,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/TRVLGuide/releases/download/alpha-46227837658-1/TRVLGuide.apk",
+              "updatedAt": "2026-11-29T05:11:46Z"
+            }
+          ]
+        },
+        {
+          "id": 461967074,
+          "tagName": "alpha-46206612008-2",
+          "title": "TRVLGuide Alpha 2",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:36:10Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/TRVLGuide/releases/tag/alpha-46206612008-2",
+          "apkAssets": [
+            {
+              "id": 806525586,
+              "fileName": "TRVLGuide.apk",
+              "sizeBytes": 28084781,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/TRVLGuide/releases/download/alpha-46206612008-2/TRVLGuide.apk",
+              "updatedAt": "2026-11-29T00:36:10Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1462088074,
+      "name": "Vehiclue",
+      "displayName": "Vehiclue",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Vehicle Scanning app",
+      "repoUrl": "https://github.com/IOTechnologies1995/Vehiclue",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T05:03:51Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462085332,
+          "tagName": "alpha-46227356123-1",
+          "title": "Vehiclue Alpha 7",
+          "changelog": "Experimental debug APK with configured persistent signing.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T05:03:51Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/Vehiclue/releases/tag/alpha-46227356123-1",
+          "apkAssets": [
+            {
+              "id": 807168578,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 30605947,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/Vehiclue/releases/download/alpha-46227356123-1/app-debug.apk",
+              "updatedAt": "2026-11-29T05:03:51Z"
+            }
+          ]
+        },
+        {
+          "id": 461963316,
+          "tagName": "alpha-46206166838-1",
+          "title": "Vehiclue Alpha 5",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:28:25Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/Vehiclue/releases/tag/alpha-46206166838-1",
+          "apkAssets": [
+            {
+              "id": 806508374,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 30602939,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/Vehiclue/releases/download/alpha-46206166838-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:28:24Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1460917537,
+      "name": "BrandiD",
+      "displayName": "BrandiD",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Brand Info App",
+      "repoUrl": "https://github.com/IOTechnologies1995/BrandiD",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T04:54:52Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462081290,
+          "tagName": "alpha-46226696100-1",
+          "title": "BrandiD Alpha 9",
+          "changelog": "Experimental debug APK with configured persistent signing.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T04:54:52Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/BrandiD/releases/tag/alpha-46226696100-1",
+          "apkAssets": [
+            {
+              "id": 807150355,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 25477736,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/BrandiD/releases/download/alpha-46226696100-1/app-debug.apk",
+              "updatedAt": "2026-11-29T04:54:52Z"
+            }
+          ]
+        },
+        {
+          "id": 461962726,
+          "tagName": "alpha-46206122622-1",
+          "title": "BrandiD Alpha 7",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:27:05Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/BrandiD/releases/tag/alpha-46206122622-1",
+          "apkAssets": [
+            {
+              "id": 806505337,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 25474720,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/BrandiD/releases/download/alpha-46206122622-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:27:04Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1462215853,
+      "name": "Thrift-tective",
+      "displayName": "Thrift tective",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "App for Thrifting",
+      "repoUrl": "https://github.com/IOTechnologies1995/Thrift-tective",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T04:48:46Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462078687,
+          "tagName": "alpha-46226284669-1",
+          "title": "Thrift-tective Alpha 6",
+          "changelog": "Experimental debug APK with configured persistent signing.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T04:48:46Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/Thrift-tective/releases/tag/alpha-46226284669-1",
+          "apkAssets": [
+            {
+              "id": 807137962,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 29413565,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/Thrift-tective/releases/download/alpha-46226284669-1/app-debug.apk",
+              "updatedAt": "2026-11-29T04:48:45Z"
+            }
+          ]
+        },
+        {
+          "id": 461962634,
+          "tagName": "alpha-46206113935-1",
+          "title": "Thrift-tective Alpha 4",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:26:52Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/Thrift-tective/releases/tag/alpha-46206113935-1",
+          "apkAssets": [
+            {
+              "id": 806504966,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 29410553,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/Thrift-tective/releases/download/alpha-46206113935-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:26:51Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1460809698,
+      "name": "DJ-Detective",
+      "displayName": "DJ Detective",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Music App",
+      "repoUrl": "https://github.com/IOTechnologies1995/DJ-Detective",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T04:33:18Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462072107,
+          "tagName": "alpha-46225083190-1",
+          "title": "DJ-Detective Alpha 12",
+          "changelog": "Experimental debug APK with configured persistent signing.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T04:33:18Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/DJ-Detective/releases/tag/alpha-46225083190-1",
+          "apkAssets": [
+            {
+              "id": 807100134,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 24520074,
+              "downloadCount": 6,
+              "downloadUrl": "https://github.com/IOTechnologies1995/DJ-Detective/releases/download/alpha-46225083190-1/app-debug.apk",
+              "updatedAt": "2026-11-29T04:33:17Z"
+            }
+          ]
+        },
+        {
+          "id": 461961215,
+          "tagName": "alpha-46206109579-1",
+          "title": "DJ-Detective Alpha 10",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:23:53Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/DJ-Detective/releases/tag/alpha-46206109579-1",
+          "apkAssets": [
+            {
+              "id": 806498781,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 24520074,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/DJ-Detective/releases/download/alpha-46206109579-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:23:53Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1460915642,
+      "name": "IMHOTEP",
+      "displayName": "IMHOTEP",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Healthcare app",
+      "repoUrl": "https://github.com/IOTechnologies1995/IMHOTEP",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T03:50:55Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462053997,
+          "tagName": "alpha-46221654955-1",
+          "title": "IMHOTEP Alpha 9",
+          "changelog": "Experimental debug APK.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T03:50:55Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/IMHOTEP/releases/tag/alpha-46221654955-1",
+          "apkAssets": [
+            {
+              "id": 807003621,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 26569057,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/IMHOTEP/releases/download/alpha-46221654955-1/app-debug.apk",
+              "updatedAt": "2026-11-29T03:50:54Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1460816082,
+      "name": "CineFILE",
+      "displayName": "CineFILE",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Cinema Curator",
+      "repoUrl": "https://github.com/IOTechnologies1995/CineFILE",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T02:36:25Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462021013,
+          "tagName": "alpha-46216460779-1",
+          "title": "CineFILE Alpha 10",
+          "changelog": "Experimental debug APK with persistent signing.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T02:36:26Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/CineFILE/releases/tag/alpha-46216460779-1",
+          "apkAssets": [
+            {
+              "id": 806813453,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 52890432,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/CineFILE/releases/download/alpha-46216460779-1/app-debug.apk",
+              "updatedAt": "2026-11-29T02:36:25Z"
+            }
+          ]
+        },
+        {
+          "id": 461963453,
+          "tagName": "alpha-46206147582-1",
+          "title": "CineFILE Alpha 8",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:28:45Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/CineFILE/releases/tag/alpha-46206147582-1",
+          "apkAssets": [
+            {
+              "id": 806508995,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 52887420,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/CineFILE/releases/download/alpha-46206147582-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:28:44Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1460812199,
+      "name": "Viewer",
+      "displayName": "Viewer",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "SL8 Youtube App",
+      "repoUrl": "https://github.com/IOTechnologies1995/Viewer",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T00:27:41Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 461962991,
+          "tagName": "alpha-46206164590-1",
+          "title": "Viewer Alpha 7",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:27:41Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/Viewer/releases/tag/alpha-46206164590-1",
+          "apkAssets": [
+            {
+              "id": 806506622,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 19263409,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/Viewer/releases/download/alpha-46206164590-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:27:41Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1460916736,
+      "name": "ColorClue",
+      "displayName": "ColorClue",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Color Matching App",
+      "repoUrl": "https://github.com/IOTechnologies1995/ColorClue",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T00:27:25Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 461962867,
+          "tagName": "alpha-46206137455-1",
+          "title": "ColorClue Alpha 7",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:27:25Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/ColorClue/releases/tag/alpha-46206137455-1",
+          "apkAssets": [
+            {
+              "id": 806506037,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 20859910,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/ColorClue/releases/download/alpha-46206137455-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:27:24Z"
+            }
+          ]
+        },
+        {
+          "id": 449986214,
+          "tagName": "Android",
+          "title": "ColorClue",
+          "changelog": "App is in continued development.\r\n\r\n**Full Changelog**: https://github.com/IOTechnologies1995/ColorClue/commits/Android",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-18T12:56:45Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/ColorClue/releases/tag/Android",
+          "apkAssets": []
+        }
+      ]
+    },
+    {
+      "repoId": 1460819862,
+      "name": "ZipWear",
+      "displayName": "ZipWear",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Weather app that suggests clothes",
+      "repoUrl": "https://github.com/IOTechnologies1995/ZipWear",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T00:27:17Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 461962807,
+          "tagName": "alpha-46206169251-1",
+          "title": "ZipWear Alpha 7",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:27:18Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/ZipWear/releases/tag/alpha-46206169251-1",
+          "apkAssets": [
+            {
+              "id": 806505749,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 20225375,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/ZipWear/releases/download/alpha-46206169251-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:27:17Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1460813138,
+      "name": "OrbitLink-SkyTrax-",
+      "displayName": "OrbitLink SkyTrax ",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Satellite Tracker",
+      "repoUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T00:27:10Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 461962762,
+          "tagName": "alpha-46206116987-1",
+          "title": "OrbitLink-SkyTrax- Alpha 7",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:27:11Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/tag/alpha-46206116987-1",
+          "apkAssets": [
+            {
+              "id": 806505544,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 21277575,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/download/alpha-46206116987-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:27:10Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1461770117,
+      "name": "FLIK",
+      "displayName": "FLIK",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Photo/Video Gallery ",
+      "repoUrl": "https://github.com/IOTechnologies1995/FLIK",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T00:27:07Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 461962739,
+          "tagName": "alpha-46206151564-1",
+          "title": "FLIK Alpha 3",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:27:07Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/FLIK/releases/tag/alpha-46206151564-1",
+          "apkAssets": [
+            {
+              "id": 806505386,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 25325324,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/FLIK/releases/download/alpha-46206151564-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:27:06Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1460818889,
+      "name": "ZHD2",
+      "displayName": "ZHD2",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Zune Inspired Media Player",
+      "repoUrl": "https://github.com/IOTechnologies1995/ZHD2",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T00:25:23Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 461961981,
+          "tagName": "alpha-46206162597-1",
+          "title": "ZHD2 Alpha 9",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:25:23Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/ZHD2/releases/tag/alpha-46206162597-1",
+          "apkAssets": [
+            {
+              "id": 806501722,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 29520966,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/ZHD2/releases/download/alpha-46206162597-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:25:23Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1460816974,
+      "name": "WLKMN",
+      "displayName": "WLKMN",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Cassette Style Media Player",
+      "repoUrl": "https://github.com/IOTechnologies1995/WLKMN",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T00:25:15Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 461961928,
+          "tagName": "alpha-46206170905-1",
+          "title": "WLKMN Alpha 8",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:25:15Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/WLKMN/releases/tag/alpha-46206170905-1",
+          "apkAssets": [
+            {
+              "id": 806501509,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 21178938,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/WLKMN/releases/download/alpha-46206170905-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:25:15Z"
+            }
+          ]
+        },
+        {
+          "id": 450089920,
+          "tagName": "Android",
+          "title": "WLKMN",
+          "changelog": "App is in continued development\r\n\r\n**Full Changelog**: https://github.com/IOTechnologies1995/WLKMN/commits/Android",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-18T14:20:17Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/WLKMN/releases/tag/Android",
+          "apkAssets": []
+        }
+      ]
+    },
+    {
+      "repoId": 1460821675,
+      "name": "SL8-Launcher",
+      "displayName": "SL8 Launcher",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Slate Launcher",
+      "repoUrl": "https://github.com/IOTechnologies1995/SL8-Launcher",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T00:24:32Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 461961545,
+          "tagName": "alpha-46206149406-1",
+          "title": "SL8-Launcher Alpha 12",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:24:32Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/tag/alpha-46206149406-1",
+          "apkAssets": [
+            {
+              "id": 806499902,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 20866970,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/download/alpha-46206149406-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:24:31Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1459093688,
+      "name": "LINK",
+      "displayName": "LINK",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Projects for SL8",
+      "repoUrl": "https://github.com/IOTechnologies1995/LINK",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T00:24:21Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 461961446,
+          "tagName": "alpha-46206124745-1",
+          "title": "LINK Alpha 12",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:24:22Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/LINK/releases/tag/alpha-46206124745-1",
+          "apkAssets": [
+            {
+              "id": 806499579,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 18962582,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/LINK/releases/download/alpha-46206124745-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:24:21Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1459203075,
+      "name": "SL8-BEAM",
+      "displayName": "SL8 BEAM",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "MESSAGING",
+      "repoUrl": "https://github.com/IOTechnologies1995/SL8-BEAM",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-29T00:24:11Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 461961358,
+          "tagName": "alpha-46206143060-1",
+          "title": "SL8-BEAM Alpha 12",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:24:11Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-BEAM/releases/tag/alpha-46206143060-1",
+          "apkAssets": [
+            {
+              "id": 806499301,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 22870321,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-BEAM/releases/download/alpha-46206143060-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:24:11Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repoId": 1468355398,
+      "name": "ZHD2-for-Windows",
+      "displayName": "ZHD2 for Windows",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "PC Version",
+      "repoUrl": "https://github.com/IOTechnologies1995/ZHD2-for-Windows",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-23T06:35:47Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": []
+    },
+    {
+      "repoId": 1464521864,
+      "name": "SL8-Desktop",
+      "displayName": "SL8 Desktop",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Desktop OS",
+      "repoUrl": "https://github.com/IOTechnologies1995/SL8-Desktop",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-20T16:20:16Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": []
+    }
+  ]
+}
