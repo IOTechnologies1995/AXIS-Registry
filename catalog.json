@@ -1,8 +1,82 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796079851316,
+  "syncedAtMillis": 1796081202105,
   "apps": [
+    {
+      "repoId": 1462135347,
+      "name": "MoodTrax",
+      "displayName": "MoodTrax",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Mood based music curator",
+      "repoUrl": "https://github.com/IOTechnologies1995/MoodTrax",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-30T23:18:41Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 462153240,
+          "tagName": "alpha-46238784943-1",
+          "title": "MoodTrax Alpha 6",
+          "changelog": "Experimental debug APK with configured persistent signing.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T07:39:16Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/tag/alpha-46238784943-1",
+          "apkAssets": [
+            {
+              "id": 807527637,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 30010188,
+              "downloadCount": 3,
+              "downloadUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/download/alpha-46238784943-1/app-debug.apk",
+              "updatedAt": "2026-11-29T07:39:15Z"
+            }
+          ]
+        },
+        {
+          "id": 462040877,
+          "tagName": "alpha-46219893228-1",
+          "title": "MoodTrax Alpha 5",
+          "changelog": "Experimental debug APK with configured persistent signing.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T03:22:06Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/tag/alpha-46219893228-1",
+          "apkAssets": [
+            {
+              "id": 806932625,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 30568641,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/download/alpha-46219893228-1/app-debug.apk",
+              "updatedAt": "2026-11-29T03:22:05Z"
+            }
+          ]
+        },
+        {
+          "id": 461963084,
+          "tagName": "alpha-46206111387-1",
+          "title": "MoodTrax Alpha 4",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:27:52Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/tag/alpha-46206111387-1",
+          "apkAssets": [
+            {
+              "id": 806507100,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 30565633,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/download/alpha-46206111387-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:27:52Z"
+            }
+          ]
+        }
+      ]
+    },
     {
       "repoId": 1463503769,
       "name": "SOLACE",
@@ -31,7 +105,7 @@
               "id": 814823676,
               "fileName": "SOLACE.apk",
               "sizeBytes": 15741421,
-              "downloadCount": 0,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/SOLACE/releases/download/alpha-46532164524-1/SOLACE.apk",
               "updatedAt": "2026-11-30T23:00:35Z"
             }
@@ -497,80 +571,6 @@
               "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/BIBLIOFile/releases/download/alpha-46213035760-2/BIBLIOFile.apk",
               "updatedAt": "2026-11-29T01:59:53Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "repoId": 1462135347,
-      "name": "MoodTrax",
-      "displayName": "MoodTrax",
-      "ownerLogin": "IOTechnologies1995",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
-      "description": "Mood based music curator",
-      "repoUrl": "https://github.com/IOTechnologies1995/MoodTrax",
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-11-29T07:39:16Z",
-      "topics": [],
-      "isArchived": false,
-      "releases": [
-        {
-          "id": 462153240,
-          "tagName": "alpha-46238784943-1",
-          "title": "MoodTrax Alpha 6",
-          "changelog": "Experimental debug APK with configured persistent signing.",
-          "isPrerelease": true,
-          "publishedAt": "2026-11-29T07:39:16Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/tag/alpha-46238784943-1",
-          "apkAssets": [
-            {
-              "id": 807527637,
-              "fileName": "app-debug.apk",
-              "sizeBytes": 30010188,
-              "downloadCount": 3,
-              "downloadUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/download/alpha-46238784943-1/app-debug.apk",
-              "updatedAt": "2026-11-29T07:39:15Z"
-            }
-          ]
-        },
-        {
-          "id": 462040877,
-          "tagName": "alpha-46219893228-1",
-          "title": "MoodTrax Alpha 5",
-          "changelog": "Experimental debug APK with configured persistent signing.",
-          "isPrerelease": true,
-          "publishedAt": "2026-11-29T03:22:06Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/tag/alpha-46219893228-1",
-          "apkAssets": [
-            {
-              "id": 806932625,
-              "fileName": "app-debug.apk",
-              "sizeBytes": 30568641,
-              "downloadCount": 4,
-              "downloadUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/download/alpha-46219893228-1/app-debug.apk",
-              "updatedAt": "2026-11-29T03:22:05Z"
-            }
-          ]
-        },
-        {
-          "id": 461963084,
-          "tagName": "alpha-46206111387-1",
-          "title": "MoodTrax Alpha 4",
-          "changelog": "Experimental debug APK. Signing may differ between builds.",
-          "isPrerelease": true,
-          "publishedAt": "2026-11-29T00:27:52Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/tag/alpha-46206111387-1",
-          "apkAssets": [
-            {
-              "id": 806507100,
-              "fileName": "app-debug.apk",
-              "sizeBytes": 30565633,
-              "downloadCount": 1,
-              "downloadUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/download/alpha-46206111387-1/app-debug.apk",
-              "updatedAt": "2026-11-29T00:27:52Z"
             }
           ]
         }
