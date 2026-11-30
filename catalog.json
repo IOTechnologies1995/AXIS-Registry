@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796010603701,
+  "syncedAtMillis": 1796016440269,
   "apps": [
     {
       "repoId": 1476107392,
@@ -1314,7 +1314,7 @@
               "id": 806499579,
               "fileName": "app-debug.apk",
               "sizeBytes": 18962582,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "downloadUrl": "https://github.com/IOTechnologies1995/LINK/releases/download/alpha-46206124745-1/app-debug.apk",
               "updatedAt": "2026-11-29T00:24:21Z"
             }
