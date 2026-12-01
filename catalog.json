@@ -1,8 +1,82 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796088386561,
+  "syncedAtMillis": 1796090619631,
   "apps": [
+    {
+      "repoId": 1477067682,
+      "name": "STRMCHSR",
+      "displayName": "STRMCHSR",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Weather App for Storm Tracking",
+      "repoUrl": "https://github.com/IOTechnologies1995/STRMCHSR",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-01T02:02:41Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 464180282,
+          "tagName": "alpha-46557873863-1",
+          "title": "STRMCHSR Alpha 4",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-01T02:02:41Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/tag/alpha-46557873863-1",
+          "apkAssets": [
+            {
+              "id": 815346296,
+              "fileName": "STRMCHSR.apk",
+              "sizeBytes": 24336329,
+              "downloadCount": 0,
+              "downloadUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/download/alpha-46557873863-1/STRMCHSR.apk",
+              "updatedAt": "2026-12-01T02:02:40Z"
+            }
+          ]
+        },
+        {
+          "id": 462690494,
+          "tagName": "alpha-46313842107-1",
+          "title": "STRMCHSR Alpha 2",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T21:46:11Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/tag/alpha-46313842107-1",
+          "apkAssets": [
+            {
+              "id": 810002758,
+              "fileName": "STRMCHSR.apk",
+              "sizeBytes": 24336329,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/download/alpha-46313842107-1/STRMCHSR.apk",
+              "updatedAt": "2026-11-29T21:46:11Z"
+            }
+          ]
+        },
+        {
+          "id": 462678548,
+          "tagName": "alpha-46311643255-1",
+          "title": "STRMCHSR Alpha 1",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T21:25:37Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/tag/alpha-46311643255-1",
+          "apkAssets": [
+            {
+              "id": 809945931,
+              "fileName": "STRMCHSR.apk",
+              "sizeBytes": 24303561,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/download/alpha-46311643255-1/STRMCHSR.apk",
+              "updatedAt": "2026-11-29T21:25:37Z"
+            }
+          ]
+        }
+      ]
+    },
     {
       "repoId": 1478639412,
       "name": "IO-Sandbox",
@@ -31,7 +105,7 @@
               "id": 815214155,
               "fileName": "IO-Sandbox.apk",
               "sizeBytes": 21097650,
-              "downloadCount": 0,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/IO-Sandbox/releases/download/alpha-46551713733-1/IO-Sandbox.apk",
               "updatedAt": "2026-12-01T01:18:50Z"
             }
@@ -67,7 +141,7 @@
               "id": 815127883,
               "fileName": "app-axis.apk",
               "sizeBytes": 18073039,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/BrandiD/releases/download/alpha-46547865356-1/app-axis.apk",
               "updatedAt": "2026-12-01T00:49:15Z"
             }
@@ -86,7 +160,7 @@
               "id": 807150355,
               "fileName": "app-debug.apk",
               "sizeBytes": 25477736,
-              "downloadCount": 4,
+              "downloadCount": 5,
               "downloadUrl": "https://github.com/IOTechnologies1995/BrandiD/releases/download/alpha-46226696100-1/app-debug.apk",
               "updatedAt": "2026-11-29T04:54:52Z"
             }
@@ -141,7 +215,7 @@
               "id": 815125210,
               "fileName": "TRVLGuide.apk",
               "sizeBytes": 28084781,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "downloadUrl": "https://github.com/IOTechnologies1995/TRVLGuide/releases/download/alpha-46547878016-1/TRVLGuide.apk",
               "updatedAt": "2026-12-01T00:48:27Z"
             }
@@ -160,7 +234,7 @@
               "id": 807185946,
               "fileName": "TRVLGuide.apk",
               "sizeBytes": 28084781,
-              "downloadCount": 4,
+              "downloadCount": 5,
               "downloadUrl": "https://github.com/IOTechnologies1995/TRVLGuide/releases/download/alpha-46227837658-1/TRVLGuide.apk",
               "updatedAt": "2026-11-29T05:11:46Z"
             }
@@ -215,7 +289,7 @@
               "id": 815083510,
               "fileName": "app-axis.apk",
               "sizeBytes": 21613677,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/Thrift-tective/releases/download/alpha-46545608424-1/app-axis.apk",
               "updatedAt": "2026-12-01T00:32:58Z"
             }
@@ -289,7 +363,7 @@
               "id": 815083237,
               "fileName": "app-axis.apk",
               "sizeBytes": 22429255,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/Vehiclue/releases/download/alpha-46545599982-1/app-axis.apk",
               "updatedAt": "2026-12-01T00:32:51Z"
             }
@@ -363,7 +437,7 @@
               "id": 815020639,
               "fileName": "app-axis.apk",
               "sizeBytes": 17363518,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/DJ-Detective/releases/download/alpha-46542358534-1/app-axis.apk",
               "updatedAt": "2026-12-01T00:09:53Z"
             }
@@ -437,7 +511,7 @@
               "id": 815019150,
               "fileName": "app-axis.apk",
               "sizeBytes": 44598940,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/CineFILE/releases/download/alpha-46542339713-1/app-axis.apk",
               "updatedAt": "2026-12-01T00:09:21Z"
             }
@@ -511,7 +585,7 @@
               "id": 815017662,
               "fileName": "BIBLIOFile.apk",
               "sizeBytes": 44145793,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/BIBLIOFile/releases/download/alpha-46542350332-1/BIBLIOFile.apk",
               "updatedAt": "2026-12-01T00:08:53Z"
             }
@@ -697,7 +771,7 @@
               "id": 814935965,
               "fileName": "app-axis.apk",
               "sizeBytes": 21702443,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/MoodTrax/releases/download/alpha-46537859883-1/app-axis.apk",
               "updatedAt": "2026-11-30T23:38:26Z"
             }
@@ -864,7 +938,7 @@
               "id": 810044676,
               "fileName": "AXIS.apk",
               "sizeBytes": 21872602,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/AXIS/releases/download/alpha-46315127194-1/AXIS.apk",
               "updatedAt": "2026-11-29T22:00:17Z"
             }
@@ -924,61 +998,6 @@
               "downloadCount": 1,
               "downloadUrl": "https://github.com/IOTechnologies1995/AXIS/releases/download/alpha-46204737876-1/AXIS.apk",
               "updatedAt": "2026-11-29T00:09:50Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "repoId": 1477067682,
-      "name": "STRMCHSR",
-      "displayName": "STRMCHSR",
-      "ownerLogin": "IOTechnologies1995",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
-      "description": "Weather App for Storm Tracking",
-      "repoUrl": "https://github.com/IOTechnologies1995/STRMCHSR",
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-11-29T21:46:11Z",
-      "topics": [],
-      "isArchived": false,
-      "releases": [
-        {
-          "id": 462690494,
-          "tagName": "alpha-46313842107-1",
-          "title": "STRMCHSR Alpha 2",
-          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
-          "isPrerelease": true,
-          "publishedAt": "2026-11-29T21:46:11Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/tag/alpha-46313842107-1",
-          "apkAssets": [
-            {
-              "id": 810002758,
-              "fileName": "STRMCHSR.apk",
-              "sizeBytes": 24336329,
-              "downloadCount": 4,
-              "downloadUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/download/alpha-46313842107-1/STRMCHSR.apk",
-              "updatedAt": "2026-11-29T21:46:11Z"
-            }
-          ]
-        },
-        {
-          "id": 462678548,
-          "tagName": "alpha-46311643255-1",
-          "title": "STRMCHSR Alpha 1",
-          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
-          "isPrerelease": true,
-          "publishedAt": "2026-11-29T21:25:37Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/tag/alpha-46311643255-1",
-          "apkAssets": [
-            {
-              "id": 809945931,
-              "fileName": "STRMCHSR.apk",
-              "sizeBytes": 24303561,
-              "downloadCount": 2,
-              "downloadUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/download/alpha-46311643255-1/STRMCHSR.apk",
-              "updatedAt": "2026-11-29T21:25:37Z"
             }
           ]
         }
