@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796090619631,
+  "syncedAtMillis": 1796093470061,
   "apps": [
     {
       "repoId": 1477067682,
@@ -14,10 +14,29 @@
       "language": "Kotlin",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-01T02:02:41Z",
+      "updatedAt": "2026-12-01T02:48:46Z",
       "topics": [],
       "isArchived": false,
       "releases": [
+        {
+          "id": 464213241,
+          "tagName": "alpha-46563706321-1",
+          "title": "STRMCHSR Alpha 7",
+          "changelog": "Experimental debug APK. Without a persistent signing key, subsequent builds may require uninstalling the previous version.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-01T02:48:47Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/tag/alpha-46563706321-1",
+          "apkAssets": [
+            {
+              "id": 815483268,
+              "fileName": "STRMCHSR.apk",
+              "sizeBytes": 24982528,
+              "downloadCount": 0,
+              "downloadUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/download/alpha-46563706321-1/STRMCHSR.apk",
+              "updatedAt": "2026-12-01T02:48:46Z"
+            }
+          ]
+        },
         {
           "id": 464180282,
           "tagName": "alpha-46557873863-1",
@@ -31,7 +50,7 @@
               "id": 815346296,
               "fileName": "STRMCHSR.apk",
               "sizeBytes": 24336329,
-              "downloadCount": 0,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/download/alpha-46557873863-1/STRMCHSR.apk",
               "updatedAt": "2026-12-01T02:02:40Z"
             }
