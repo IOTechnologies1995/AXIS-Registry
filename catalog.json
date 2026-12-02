@@ -1558,42 +1558,6 @@
       ]
     },
     {
-      "repoId": 1460915642,
-      "name": "IMHOTEP",
-      "displayName": "IMHOTEP",
-      "ownerLogin": "IOTechnologies1995",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
-      "description": "Healthcare app",
-      "repoUrl": "https://github.com/IOTechnologies1995/IMHOTEP",
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-11-29T03:50:55Z",
-      "topics": [],
-      "isArchived": false,
-      "releases": [
-        {
-          "id": 462053997,
-          "tagName": "alpha-46221654955-1",
-          "title": "IMHOTEP Alpha 9",
-          "changelog": "Experimental debug APK.",
-          "isPrerelease": true,
-          "publishedAt": "2026-11-29T03:50:55Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/IMHOTEP/releases/tag/alpha-46221654955-1",
-          "apkAssets": [
-            {
-              "id": 807003621,
-              "fileName": "app-debug.apk",
-              "sizeBytes": 26569057,
-              "downloadCount": 2,
-              "downloadUrl": "https://github.com/IOTechnologies1995/IMHOTEP/releases/download/alpha-46221654955-1/app-debug.apk",
-              "updatedAt": "2026-11-29T03:50:54Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "repoId": 1460812199,
       "name": "Viewer",
       "displayName": "Viewer",
