@@ -4,6 +4,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+# Refresh catalog after CLK v2 APK publication.
 OWNER = "IOTechnologies1995"
 BASE = "https://api.github.com"
 def pages(path):
