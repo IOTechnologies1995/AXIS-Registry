@@ -25,7 +25,7 @@ def pages(path):
 def main():
     apps = []
     for repo in pages(f"/users/{OWNER}/repos?per_page=100&type=owner"):
-        if repo["private"] or repo["name"].lower() == "axis-registry":
+        if repo["private"] or repo["name"].lower() in {"axis-registry", "clk"}:
             continue
         releases = []
         for release in pages(f"/repos/{OWNER}/{repo['name']}/releases?per_page=15"):
