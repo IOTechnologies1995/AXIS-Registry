@@ -1,8 +1,82 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796178488526,
+  "syncedAtMillis": 1796181437527,
   "apps": [
+    {
+      "repoId": 1459203075,
+      "name": "SL8-BEAM",
+      "displayName": "SL8 BEAM",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "MESSAGING",
+      "repoUrl": "https://github.com/IOTechnologies1995/SL8-BEAM",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-02T02:58:47Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 465753061,
+          "tagName": "alpha-46798668896-1",
+          "title": "SL8-BEAM Alpha 14",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T02:58:48Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-BEAM/releases/tag/alpha-46798668896-1",
+          "apkAssets": [
+            {
+              "id": 820348557,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 22920301,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-BEAM/releases/download/alpha-46798668896-1/app-debug.apk",
+              "updatedAt": "2026-12-02T02:58:47Z"
+            }
+          ]
+        },
+        {
+          "id": 465750020,
+          "tagName": "alpha-46798337295-1",
+          "title": "SL8-BEAM Alpha 13",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T02:54:22Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-BEAM/releases/tag/alpha-46798337295-1",
+          "apkAssets": [
+            {
+              "id": 820336270,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 22920301,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-BEAM/releases/download/alpha-46798337295-1/app-debug.apk",
+              "updatedAt": "2026-12-02T02:54:21Z"
+            }
+          ]
+        },
+        {
+          "id": 461961358,
+          "tagName": "alpha-46206143060-1",
+          "title": "SL8-BEAM Alpha 12",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:24:11Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-BEAM/releases/tag/alpha-46206143060-1",
+          "apkAssets": [
+            {
+              "id": 806499301,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 22870321,
+              "downloadCount": 3,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-BEAM/releases/download/alpha-46206143060-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:24:11Z"
+            }
+          ]
+        }
+      ]
+    },
     {
       "repoId": 1480107437,
       "name": "SKN",
@@ -14,10 +88,29 @@
       "language": "Kotlin",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-02T02:26:47Z",
+      "updatedAt": "2026-12-02T02:32:11Z",
       "topics": [],
       "isArchived": false,
       "releases": [
+        {
+          "id": 465734606,
+          "tagName": "alpha-46795547668-1",
+          "title": "SKN Alpha 3",
+          "changelog": "Experimental test APK. Signing may differ between builds unless persistent signing is configured.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T02:32:11Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SKN/releases/tag/alpha-46795547668-1",
+          "apkAssets": [
+            {
+              "id": 820271158,
+              "fileName": "SKN.apk",
+              "sizeBytes": 20591762,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SKN/releases/download/alpha-46795547668-1/SKN.apk",
+              "updatedAt": "2026-12-02T02:32:10Z"
+            }
+          ]
+        },
         {
           "id": 465730553,
           "tagName": "alpha-46794883211-1",
@@ -31,7 +124,7 @@
               "id": 820253907,
               "fileName": "SKN.apk",
               "sizeBytes": 20591766,
-              "downloadCount": 0,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/SKN/releases/download/alpha-46794883211-1/SKN.apk",
               "updatedAt": "2026-12-02T02:26:47Z"
             }
@@ -1653,42 +1746,6 @@
               "downloadCount": 4,
               "downloadUrl": "https://github.com/IOTechnologies1995/LINK/releases/download/alpha-46206124745-1/app-debug.apk",
               "updatedAt": "2026-11-29T00:24:21Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "repoId": 1459203075,
-      "name": "SL8-BEAM",
-      "displayName": "SL8 BEAM",
-      "ownerLogin": "IOTechnologies1995",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
-      "description": "MESSAGING",
-      "repoUrl": "https://github.com/IOTechnologies1995/SL8-BEAM",
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-11-29T00:24:11Z",
-      "topics": [],
-      "isArchived": false,
-      "releases": [
-        {
-          "id": 461961358,
-          "tagName": "alpha-46206143060-1",
-          "title": "SL8-BEAM Alpha 12",
-          "changelog": "Experimental debug APK. Signing may differ between builds.",
-          "isPrerelease": true,
-          "publishedAt": "2026-11-29T00:24:11Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-BEAM/releases/tag/alpha-46206143060-1",
-          "apkAssets": [
-            {
-              "id": 806499301,
-              "fileName": "app-debug.apk",
-              "sizeBytes": 22870321,
-              "downloadCount": 3,
-              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-BEAM/releases/download/alpha-46206143060-1/app-debug.apk",
-              "updatedAt": "2026-11-29T00:24:11Z"
             }
           ]
         }
