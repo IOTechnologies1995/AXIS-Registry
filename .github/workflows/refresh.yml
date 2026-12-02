@@ -19,19 +19,34 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Generate and validate catalog
+      - name: Generate, validate and publish catalog
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python scripts/generate_catalog.py
-      - name: Publish catalog
+        shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.json
-          if ! git diff --cached --quiet; then
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/generate_catalog.py
+            git add catalog.json
+            if git diff --cached --quiet; then
+              echo "Catalog already current"
+              exit 0
+            fi
             git commit -m "Refresh AXIS catalog"
-            git push
-          fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "::warning::Catalog push failed on attempt $attempt; refreshing and regenerating"
+            sleep $((attempt * 3))
+          done
+          echo "::error::Unable to publish catalog after four attempts"
+          exit 1
