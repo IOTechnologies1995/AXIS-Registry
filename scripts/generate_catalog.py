@@ -4,7 +4,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-# Refresh catalog after SKN Alpha 2 APK publication.
+# Refresh catalog after BEAM Alpha 14 APK publication.
 OWNER = "IOTechnologies1995"
 BASE = "https://api.github.com"
 def pages(path):
