@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796231326083,
+  "syncedAtMillis": 1796231482885,
   "apps": [
     {
       "repoId": 1480107437,
@@ -111,6 +111,25 @@
       "topics": [],
       "isArchived": false,
       "releases": [
+        {
+          "id": 466600701,
+          "tagName": "alpha-46926313441-1",
+          "title": "LINK Alpha 14",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T16:34:19Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/LINK/releases/tag/alpha-46926313441-1",
+          "apkAssets": [
+            {
+              "id": 823116073,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 18963263,
+              "downloadCount": 0,
+              "downloadUrl": "https://github.com/IOTechnologies1995/LINK/releases/download/alpha-46926313441-1/app-debug.apk",
+              "updatedAt": "2026-12-02T16:34:18Z"
+            }
+          ]
+        },
         {
           "id": 466542127,
           "tagName": "alpha-46918912252-1",
