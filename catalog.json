@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796227138643,
+  "syncedAtMillis": 1796229731172,
   "apps": [
     {
       "repoId": 1459093688,
@@ -14,7 +14,7 @@
       "language": "Kotlin",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-02T15:50:11Z",
+      "updatedAt": "2026-12-02T16:34:18Z",
       "topics": [],
       "isArchived": false,
       "releases": [
@@ -31,7 +31,7 @@
               "id": 822938240,
               "fileName": "app-debug.apk",
               "sizeBytes": 18963259,
-              "downloadCount": 0,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/LINK/releases/download/alpha-46918912252-1/app-debug.apk",
               "updatedAt": "2026-12-02T15:50:11Z"
             }
@@ -86,7 +86,7 @@
               "id": 822933576,
               "fileName": "SKN.apk",
               "sizeBytes": 20608766,
-              "downloadCount": 0,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/SKN/releases/download/alpha-46918923489-1/SKN.apk",
               "updatedAt": "2026-12-02T15:49:02Z"
             }
