@@ -1,8 +1,158 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796242207331,
+  "syncedAtMillis": 1796249331563,
   "apps": [
+    {
+      "repoId": 1460821675,
+      "name": "SL8-Launcher",
+      "displayName": "SL8 Launcher",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Slate Launcher",
+      "repoUrl": "https://github.com/IOTechnologies1995/SL8-Launcher",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-02T21:07:51Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 466836012,
+          "tagName": "alpha-46961005166-1",
+          "title": "SL8-Launcher Alpha 18",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T20:16:40Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/tag/alpha-46961005166-1",
+          "apkAssets": [
+            {
+              "id": 823913841,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 20866970,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/download/alpha-46961005166-1/app-debug.apk",
+              "updatedAt": "2026-12-02T20:16:39Z"
+            }
+          ]
+        },
+        {
+          "id": 466835720,
+          "tagName": "alpha-46960969730-1",
+          "title": "SL8-Launcher Alpha 17",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T20:16:27Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/tag/alpha-46960969730-1",
+          "apkAssets": [
+            {
+              "id": 823912928,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 20866970,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/download/alpha-46960969730-1/app-debug.apk",
+              "updatedAt": "2026-12-02T20:16:27Z"
+            }
+          ]
+        },
+        {
+          "id": 466835691,
+          "tagName": "alpha-46960936372-1",
+          "title": "SL8-Launcher Alpha 16",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T20:16:27Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/tag/alpha-46960936372-1",
+          "apkAssets": [
+            {
+              "id": 823912849,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 20866970,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/download/alpha-46960936372-1/app-debug.apk",
+              "updatedAt": "2026-12-02T20:16:26Z"
+            }
+          ]
+        },
+        {
+          "id": 466836935,
+          "tagName": "alpha-46960917004-1",
+          "title": "SL8-Launcher Alpha 15",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T20:17:28Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/tag/alpha-46960917004-1",
+          "apkAssets": [
+            {
+              "id": 823917027,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 20866970,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/download/alpha-46960917004-1/app-debug.apk",
+              "updatedAt": "2026-12-02T20:17:27Z"
+            }
+          ]
+        },
+        {
+          "id": 466834960,
+          "tagName": "alpha-46960898132-1",
+          "title": "SL8-Launcher Alpha 14",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T20:15:50Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/tag/alpha-46960898132-1",
+          "apkAssets": [
+            {
+              "id": 823910276,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 20866970,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/download/alpha-46960898132-1/app-debug.apk",
+              "updatedAt": "2026-12-02T20:15:50Z"
+            }
+          ]
+        },
+        {
+          "id": 466486429,
+          "tagName": "alpha-46910872300-1",
+          "title": "SL8-Launcher Alpha 13",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T15:09:40Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/tag/alpha-46910872300-1",
+          "apkAssets": [
+            {
+              "id": 822781411,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 20866970,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/download/alpha-46910872300-1/app-debug.apk",
+              "updatedAt": "2026-12-02T15:09:40Z"
+            }
+          ]
+        },
+        {
+          "id": 461961545,
+          "tagName": "alpha-46206149406-1",
+          "title": "SL8-Launcher Alpha 12",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:24:32Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/tag/alpha-46206149406-1",
+          "apkAssets": [
+            {
+              "id": 806499902,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 20866970,
+              "downloadCount": 3,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/download/alpha-46206149406-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:24:31Z"
+            }
+          ]
+        }
+      ]
+    },
     {
       "repoId": 1476107392,
       "name": "AXIS",
@@ -315,61 +465,6 @@
               "downloadCount": 4,
               "downloadUrl": "https://github.com/IOTechnologies1995/LINK/releases/download/alpha-46206124745-1/app-debug.apk",
               "updatedAt": "2026-11-29T00:24:21Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "repoId": 1460821675,
-      "name": "SL8-Launcher",
-      "displayName": "SL8 Launcher",
-      "ownerLogin": "IOTechnologies1995",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
-      "description": "Slate Launcher",
-      "repoUrl": "https://github.com/IOTechnologies1995/SL8-Launcher",
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-12-02T15:09:40Z",
-      "topics": [],
-      "isArchived": false,
-      "releases": [
-        {
-          "id": 466486429,
-          "tagName": "alpha-46910872300-1",
-          "title": "SL8-Launcher Alpha 13",
-          "changelog": "Experimental debug APK. Signing may differ between builds.",
-          "isPrerelease": true,
-          "publishedAt": "2026-12-02T15:09:40Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/tag/alpha-46910872300-1",
-          "apkAssets": [
-            {
-              "id": 822781411,
-              "fileName": "app-debug.apk",
-              "sizeBytes": 20866970,
-              "downloadCount": 2,
-              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/download/alpha-46910872300-1/app-debug.apk",
-              "updatedAt": "2026-12-02T15:09:40Z"
-            }
-          ]
-        },
-        {
-          "id": 461961545,
-          "tagName": "alpha-46206149406-1",
-          "title": "SL8-Launcher Alpha 12",
-          "changelog": "Experimental debug APK. Signing may differ between builds.",
-          "isPrerelease": true,
-          "publishedAt": "2026-11-29T00:24:32Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/tag/alpha-46206149406-1",
-          "apkAssets": [
-            {
-              "id": 806499902,
-              "fileName": "app-debug.apk",
-              "sizeBytes": 20866970,
-              "downloadCount": 3,
-              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/download/alpha-46206149406-1/app-debug.apk",
-              "updatedAt": "2026-11-29T00:24:31Z"
             }
           ]
         }
