@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796234611925,
+  "syncedAtMillis": 1796240010699,
   "apps": [
     {
       "repoId": 1480107437,
@@ -18,6 +18,44 @@
       "topics": [],
       "isArchived": false,
       "releases": [
+        {
+          "id": 466651741,
+          "tagName": "alpha-46932916375-1",
+          "title": "SKN Alpha 6",
+          "changelog": "Experimental test APK. Signing may differ between builds unless persistent signing is configured.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T17:21:30Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SKN/releases/tag/alpha-46932916375-1",
+          "apkAssets": [
+            {
+              "id": 823293411,
+              "fileName": "SKN.apk",
+              "sizeBytes": 20641534,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SKN/releases/download/alpha-46932916375-1/SKN.apk",
+              "updatedAt": "2026-12-02T17:21:29Z"
+            }
+          ]
+        },
+        {
+          "id": 466635887,
+          "tagName": "alpha-46931278435-1",
+          "title": "SKN Alpha 5",
+          "changelog": "Experimental test APK. Signing may differ between builds unless persistent signing is configured.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T17:05:54Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SKN/releases/tag/alpha-46931278435-1",
+          "apkAssets": [
+            {
+              "id": 823237836,
+              "fileName": "SKN.apk",
+              "sizeBytes": 20641534,
+              "downloadCount": 1,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SKN/releases/download/alpha-46931278435-1/SKN.apk",
+              "updatedAt": "2026-12-02T17:05:53Z"
+            }
+          ]
+        },
         {
           "id": 466540514,
           "tagName": "alpha-46918923489-1",
