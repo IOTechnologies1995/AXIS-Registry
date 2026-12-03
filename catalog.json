@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796327481316,
+  "syncedAtMillis": 1796327838497,
   "apps": [
     {
       "repoId": 1460821675,
@@ -14,10 +14,29 @@
       "language": "Kotlin",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-03T19:43:21Z",
+      "updatedAt": "2026-12-03T19:56:12Z",
       "topics": [],
       "isArchived": false,
       "releases": [
+        {
+          "id": 468270293,
+          "tagName": "alpha-47190259401-1",
+          "title": "SL8-Launcher Alpha 50",
+          "changelog": "Experimental debug APK. Android versionCode: 50. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-03T19:56:12Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/tag/alpha-47190259401-1",
+          "apkAssets": [
+            {
+              "id": 828791520,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 20883354,
+              "downloadCount": 0,
+              "downloadUrl": "https://github.com/IOTechnologies1995/SL8-Launcher/releases/download/alpha-47190259401-1/app-debug.apk",
+              "updatedAt": "2026-12-03T19:56:12Z"
+            }
+          ]
+        },
         {
           "id": 468256137,
           "tagName": "alpha-47187684843-1",
