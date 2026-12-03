@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796249331563,
+  "syncedAtMillis": 1796256547169,
   "apps": [
     {
       "repoId": 1460821675,
@@ -1961,6 +1961,22 @@
           "apkAssets": []
         }
       ]
+    },
+    {
+      "repoId": 1481404364,
+      "name": "NetCom-for-Windows",
+      "displayName": "NetCom for Windows",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Netcom Browser for Win",
+      "repoUrl": "https://github.com/IOTechnologies1995/NetCom-for-Windows",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-03T00:00:05Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": []
     },
     {
       "repoId": 1468355398,
