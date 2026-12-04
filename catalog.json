@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796385646063,
+  "syncedAtMillis": 1796388687692,
   "apps": [
     {
       "repoId": 1477067682,
@@ -31,7 +31,7 @@
               "id": 831971075,
               "fileName": "STRMCHSR.apk",
               "sizeBytes": 24982528,
-              "downloadCount": 0,
+              "downloadCount": 2,
               "downloadUrl": "https://github.com/IOTechnologies1995/STRMCHSR/releases/download/alpha-47329784421-1/STRMCHSR.apk",
               "updatedAt": "2026-12-04T11:59:42Z"
             }
