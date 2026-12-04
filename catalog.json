@@ -1,8 +1,63 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796394727896,
+  "syncedAtMillis": 1796399066048,
   "apps": [
+    {
+      "repoId": 1480079740,
+      "name": "CLK-v2",
+      "displayName": "CLK v2",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "New Clock App",
+      "repoUrl": "https://github.com/IOTechnologies1995/CLK-v2",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-04T14:50:27Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 466386394,
+          "tagName": "alpha-46896985102-1",
+          "title": "CLK-v2 Alpha 3",
+          "changelog": "Experimental test APK. Signing may differ between builds unless persistent signing is configured.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T13:57:52Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/CLK-v2/releases/tag/alpha-46896985102-1",
+          "apkAssets": [
+            {
+              "id": 822489962,
+              "fileName": "CLK-v2.apk",
+              "sizeBytes": 18130372,
+              "downloadCount": 5,
+              "downloadUrl": "https://github.com/IOTechnologies1995/CLK-v2/releases/download/alpha-46896985102-1/CLK-v2.apk",
+              "updatedAt": "2026-12-02T13:57:51Z"
+            }
+          ]
+        },
+        {
+          "id": 465688486,
+          "tagName": "alpha-46787172615-1",
+          "title": "CLK-v2 Alpha 2",
+          "changelog": "Experimental test APK. Signing may differ between builds unless persistent signing is configured.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-02T01:28:49Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/CLK-v2/releases/tag/alpha-46787172615-1",
+          "apkAssets": [
+            {
+              "id": 820079010,
+              "fileName": "CLK-v2.apk",
+              "sizeBytes": 18130372,
+              "downloadCount": 2,
+              "downloadUrl": "https://github.com/IOTechnologies1995/CLK-v2/releases/download/alpha-46787172615-1/CLK-v2.apk",
+              "updatedAt": "2026-12-02T01:28:48Z"
+            }
+          ]
+        }
+      ]
+    },
     {
       "repoId": 1477067682,
       "name": "STRMCHSR",
@@ -634,61 +689,6 @@
               "downloadCount": 4,
               "downloadUrl": "https://github.com/IOTechnologies1995/LINK/releases/download/alpha-46206124745-1/app-debug.apk",
               "updatedAt": "2026-11-29T00:24:21Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "repoId": 1480079740,
-      "name": "CLK-v2",
-      "displayName": "CLK v2",
-      "ownerLogin": "IOTechnologies1995",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
-      "description": "New Clock App",
-      "repoUrl": "https://github.com/IOTechnologies1995/CLK-v2",
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-12-02T13:57:52Z",
-      "topics": [],
-      "isArchived": false,
-      "releases": [
-        {
-          "id": 466386394,
-          "tagName": "alpha-46896985102-1",
-          "title": "CLK-v2 Alpha 3",
-          "changelog": "Experimental test APK. Signing may differ between builds unless persistent signing is configured.",
-          "isPrerelease": true,
-          "publishedAt": "2026-12-02T13:57:52Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/CLK-v2/releases/tag/alpha-46896985102-1",
-          "apkAssets": [
-            {
-              "id": 822489962,
-              "fileName": "CLK-v2.apk",
-              "sizeBytes": 18130372,
-              "downloadCount": 5,
-              "downloadUrl": "https://github.com/IOTechnologies1995/CLK-v2/releases/download/alpha-46896985102-1/CLK-v2.apk",
-              "updatedAt": "2026-12-02T13:57:51Z"
-            }
-          ]
-        },
-        {
-          "id": 465688486,
-          "tagName": "alpha-46787172615-1",
-          "title": "CLK-v2 Alpha 2",
-          "changelog": "Experimental test APK. Signing may differ between builds unless persistent signing is configured.",
-          "isPrerelease": true,
-          "publishedAt": "2026-12-02T01:28:49Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/CLK-v2/releases/tag/alpha-46787172615-1",
-          "apkAssets": [
-            {
-              "id": 820079010,
-              "fileName": "CLK-v2.apk",
-              "sizeBytes": 18130372,
-              "downloadCount": 2,
-              "downloadUrl": "https://github.com/IOTechnologies1995/CLK-v2/releases/download/alpha-46787172615-1/CLK-v2.apk",
-              "updatedAt": "2026-12-02T01:28:48Z"
             }
           ]
         }
@@ -2037,6 +2037,22 @@
           "apkAssets": []
         }
       ]
+    },
+    {
+      "repoId": 1483689624,
+      "name": "Run-It-Back",
+      "displayName": "Run It Back",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "IN DEV Game",
+      "repoUrl": "https://github.com/IOTechnologies1995/Run-It-Back",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-04T15:40:40Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": []
     },
     {
       "repoId": 1482926301,
