@@ -1,8 +1,63 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796429196046,
+  "syncedAtMillis": 1796432914529,
   "apps": [
+    {
+      "repoId": 1460818889,
+      "name": "ZHD2",
+      "displayName": "ZHD2",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Zune Inspired Media Player",
+      "repoUrl": "https://github.com/IOTechnologies1995/ZHD2",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-05T01:07:22Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 469907378,
+          "tagName": "alpha-47458913019-1",
+          "title": "ZHD2 Alpha 22",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-05T01:07:22Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/ZHD2/releases/tag/alpha-47458913019-1",
+          "apkAssets": [
+            {
+              "id": 834693736,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 29537430,
+              "downloadCount": 0,
+              "downloadUrl": "https://github.com/IOTechnologies1995/ZHD2/releases/download/alpha-47458913019-1/app-debug.apk",
+              "updatedAt": "2026-12-05T01:07:21Z"
+            }
+          ]
+        },
+        {
+          "id": 461961981,
+          "tagName": "alpha-46206162597-1",
+          "title": "ZHD2 Alpha 9",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:25:23Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/ZHD2/releases/tag/alpha-46206162597-1",
+          "apkAssets": [
+            {
+              "id": 806501722,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 29520966,
+              "downloadCount": 4,
+              "downloadUrl": "https://github.com/IOTechnologies1995/ZHD2/releases/download/alpha-46206162597-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:25:23Z"
+            }
+          ]
+        }
+      ]
+    },
     {
       "repoId": 1480079740,
       "name": "CLK-v2",
@@ -1951,42 +2006,6 @@
               "downloadCount": 4,
               "downloadUrl": "https://github.com/IOTechnologies1995/FLIK/releases/download/alpha-46206151564-1/app-debug.apk",
               "updatedAt": "2026-11-29T00:27:06Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "repoId": 1460818889,
-      "name": "ZHD2",
-      "displayName": "ZHD2",
-      "ownerLogin": "IOTechnologies1995",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
-      "description": "Zune Inspired Media Player",
-      "repoUrl": "https://github.com/IOTechnologies1995/ZHD2",
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-11-29T00:25:23Z",
-      "topics": [],
-      "isArchived": false,
-      "releases": [
-        {
-          "id": 461961981,
-          "tagName": "alpha-46206162597-1",
-          "title": "ZHD2 Alpha 9",
-          "changelog": "Experimental debug APK. Signing may differ between builds.",
-          "isPrerelease": true,
-          "publishedAt": "2026-11-29T00:25:23Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/ZHD2/releases/tag/alpha-46206162597-1",
-          "apkAssets": [
-            {
-              "id": 806501722,
-              "fileName": "app-debug.apk",
-              "sizeBytes": 29520966,
-              "downloadCount": 4,
-              "downloadUrl": "https://github.com/IOTechnologies1995/ZHD2/releases/download/alpha-46206162597-1/app-debug.apk",
-              "updatedAt": "2026-11-29T00:25:23Z"
             }
           ]
         }
