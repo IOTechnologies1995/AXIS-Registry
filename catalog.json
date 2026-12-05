@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796483879198,
+  "syncedAtMillis": 1796484458076,
   "apps": [
     {
       "repoId": 1460813138,
@@ -31,7 +31,7 @@
               "id": 837119116,
               "fileName": "app-debug.apk",
               "sizeBytes": 21310343,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "downloadUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/download/alpha-47534300517-1/app-debug.apk",
               "updatedAt": "2026-12-05T15:09:21Z"
             }
@@ -69,7 +69,7 @@
               "id": 837114553,
               "fileName": "app-debug.apk",
               "sizeBytes": 21293959,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "downloadUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/download/alpha-47534231984-1/app-debug.apk",
               "updatedAt": "2026-12-05T15:07:54Z"
             }
