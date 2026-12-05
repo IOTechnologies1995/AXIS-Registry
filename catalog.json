@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796511106679,
+  "syncedAtMillis": 1796513224948,
   "apps": [
     {
       "repoId": 1480107437,
@@ -31,7 +31,7 @@
               "id": 838549974,
               "fileName": "SKN.apk",
               "sizeBytes": 22921055,
-              "downloadCount": 0,
+              "downloadCount": 3,
               "downloadUrl": "https://github.com/IOTechnologies1995/SKN/releases/download/alpha-47578931758-1/SKN.apk",
               "updatedAt": "2026-12-05T22:49:40Z"
             }
