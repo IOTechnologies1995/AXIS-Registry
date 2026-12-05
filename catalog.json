@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796495387315,
+  "syncedAtMillis": 1796499588201,
   "apps": [
     {
       "repoId": 1460813138,
@@ -2132,6 +2132,22 @@
           "apkAssets": []
         }
       ]
+    },
+    {
+      "repoId": 1484993559,
+      "name": "DataView",
+      "displayName": "DataView",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "file browser",
+      "repoUrl": "https://github.com/IOTechnologies1995/DataView",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-05T18:40:19Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": []
     },
     {
       "repoId": 1483689624,
