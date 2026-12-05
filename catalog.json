@@ -1,8 +1,101 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796481000224,
+  "syncedAtMillis": 1796483879198,
   "apps": [
+    {
+      "repoId": 1460813138,
+      "name": "OrbitLink-SkyTrax-",
+      "displayName": "OrbitLink SkyTrax ",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "Satellite Tracker",
+      "repoUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-05T15:09:22Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 470416045,
+          "tagName": "alpha-47534300517-1",
+          "title": "OrbitLink-SkyTrax- Alpha 10",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-05T15:09:22Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/tag/alpha-47534300517-1",
+          "apkAssets": [
+            {
+              "id": 837119116,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 21310343,
+              "downloadCount": 0,
+              "downloadUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/download/alpha-47534300517-1/app-debug.apk",
+              "updatedAt": "2026-12-05T15:09:21Z"
+            }
+          ]
+        },
+        {
+          "id": 470415411,
+          "tagName": "alpha-47534297174-1",
+          "title": "OrbitLink-SkyTrax- Alpha 9",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-05T15:08:22Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/tag/alpha-47534297174-1",
+          "apkAssets": [
+            {
+              "id": 837115941,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 21310343,
+              "downloadCount": 0,
+              "downloadUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/download/alpha-47534297174-1/app-debug.apk",
+              "updatedAt": "2026-12-05T15:08:21Z"
+            }
+          ]
+        },
+        {
+          "id": 470415101,
+          "tagName": "alpha-47534231984-1",
+          "title": "OrbitLink-SkyTrax- Alpha 8",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-12-05T15:07:55Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/tag/alpha-47534231984-1",
+          "apkAssets": [
+            {
+              "id": 837114553,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 21293959,
+              "downloadCount": 0,
+              "downloadUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/download/alpha-47534231984-1/app-debug.apk",
+              "updatedAt": "2026-12-05T15:07:54Z"
+            }
+          ]
+        },
+        {
+          "id": 461962762,
+          "tagName": "alpha-46206116987-1",
+          "title": "OrbitLink-SkyTrax- Alpha 7",
+          "changelog": "Experimental debug APK. Signing may differ between builds.",
+          "isPrerelease": true,
+          "publishedAt": "2026-11-29T00:27:11Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/tag/alpha-46206116987-1",
+          "apkAssets": [
+            {
+              "id": 806505544,
+              "fileName": "app-debug.apk",
+              "sizeBytes": 21277575,
+              "downloadCount": 7,
+              "downloadUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/download/alpha-46206116987-1/app-debug.apk",
+              "updatedAt": "2026-11-29T00:27:10Z"
+            }
+          ]
+        }
+      ]
+    },
     {
       "repoId": 1460821675,
       "name": "SL8-Launcher",
@@ -1953,42 +2046,6 @@
               "downloadCount": 4,
               "downloadUrl": "https://github.com/IOTechnologies1995/ZipWear/releases/download/alpha-46206169251-1/app-debug.apk",
               "updatedAt": "2026-11-29T00:27:17Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "repoId": 1460813138,
-      "name": "OrbitLink-SkyTrax-",
-      "displayName": "OrbitLink SkyTrax ",
-      "ownerLogin": "IOTechnologies1995",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
-      "description": "Satellite Tracker",
-      "repoUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-",
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-11-29T00:27:10Z",
-      "topics": [],
-      "isArchived": false,
-      "releases": [
-        {
-          "id": 461962762,
-          "tagName": "alpha-46206116987-1",
-          "title": "OrbitLink-SkyTrax- Alpha 7",
-          "changelog": "Experimental debug APK. Signing may differ between builds.",
-          "isPrerelease": true,
-          "publishedAt": "2026-11-29T00:27:11Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/tag/alpha-46206116987-1",
-          "apkAssets": [
-            {
-              "id": 806505544,
-              "fileName": "app-debug.apk",
-              "sizeBytes": 21277575,
-              "downloadCount": 7,
-              "downloadUrl": "https://github.com/IOTechnologies1995/OrbitLink-SkyTrax-/releases/download/alpha-46206116987-1/app-debug.apk",
-              "updatedAt": "2026-11-29T00:27:10Z"
             }
           ]
         }
