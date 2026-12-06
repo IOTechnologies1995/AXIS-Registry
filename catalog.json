@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796516876613,
+  "syncedAtMillis": 1796526281807,
   "apps": [
     {
       "repoId": 1480107437,
@@ -217,7 +217,7 @@
       "description": "Zune Inspired Media Player",
       "repoUrl": "https://github.com/IOTechnologies1995/ZHD2",
       "language": "Kotlin",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "updatedAt": "2026-12-05T21:27:49Z",
       "topics": [],
@@ -960,7 +960,7 @@
       "displayName": "SL8 BEAM",
       "ownerLogin": "IOTechnologies1995",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
-      "description": "MESSAGING",
+      "description": "SL8 Messaging Client",
       "repoUrl": "https://github.com/IOTechnologies1995/SL8-BEAM",
       "language": "Kotlin",
       "stars": 0,
@@ -2227,6 +2227,43 @@
       ]
     },
     {
+      "repoId": 1468355398,
+      "name": "ZHD2-for-Windows",
+      "displayName": "ZHD2 for Windows",
+      "ownerLogin": "IOTechnologies1995",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
+      "description": "PC Version",
+      "repoUrl": "https://github.com/IOTechnologies1995/ZHD2-for-Windows",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "updatedAt": "2026-12-06T02:25:34Z",
+      "topics": [],
+      "isArchived": false,
+      "releases": [
+        {
+          "id": 470834942,
+          "tagName": "v1.5.0",
+          "title": "ZHD2 for Windows | Release 1.5",
+          "changelog": "# ZHD2 for Windows | Release 1.5\r\n\r\nRediscover your music.\r\n\r\n- Branded Windows installer and uninstaller.\r\n- Manual track and album metadata editing, including artwork, with library edit buttons and context menus.\r\n- USB removable-storage music transfers with duplicate detection and no overwrite.\r\n- Screensaver dismissal and theme label improvements.\r\n- Existing user data retained by default.\r\n\r\nMetadata edits are stored in the ZHD2 library, not embedded in audio files. MTP and native Zune synchronization are not supported in this release. Windows x64 and ARM64 installers are provided.\r\n\r\nIndependent project inspired by Zune; not affiliated with Microsoft.\r\n",
+          "isPrerelease": false,
+          "publishedAt": "2026-12-06T02:25:34Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/ZHD2-for-Windows/releases/tag/v1.5.0",
+          "apkAssets": []
+        },
+        {
+          "id": 467150493,
+          "tagName": "v1.0.0",
+          "title": "ZHD2 for Windows | Release 1.0",
+          "changelog": "# ZHD2 for Windows | Release 1.0\r\n\r\nDecember 2, 2026 · IO TechTronix\r\n\r\nAn independent tribute to the Zune experience.\r\n\r\n- Zune HD, Zune 30GB and Windows 8-inspired interfaces, with animated navigation and Living Artwork.\r\n- Local music and video libraries, native folder selection and persistent preferences.\r\n- Embedded and online music metadata, album artwork retrieval, progress and manual refresh.\r\n- Heritage screensavers, fullscreen (F11), and automatic screensaver suppression during video playback.\r\n- Spotify search links and branded missing-artwork placeholders.\r\n- Windows x64 and ARM64 installers.\r\n\r\nOnline metadata depends on available tags and catalog coverage. Spotify links open search results; internet radio is not included. This is an independent project, not affiliated with Microsoft or Spotify.\r\n\r\n> The Zune was released in 2006 with the hope of creating a ecosystem for likeminded music lovers. Unfortunately that idea was scrapped only five years later. This software was created to show that the love for that hope is still alive! #jointhesocial - IO TechTronix (2026)\r\n",
+          "isPrerelease": false,
+          "publishedAt": "2026-12-03T02:01:33Z",
+          "htmlUrl": "https://github.com/IOTechnologies1995/ZHD2-for-Windows/releases/tag/v1.0.0",
+          "apkAssets": []
+        }
+      ]
+    },
+    {
       "repoId": 1483689624,
       "name": "Run-It-Back",
       "displayName": "Run It Back",
@@ -2273,33 +2310,6 @@
       "topics": [],
       "isArchived": false,
       "releases": []
-    },
-    {
-      "repoId": 1468355398,
-      "name": "ZHD2-for-Windows",
-      "displayName": "ZHD2 for Windows",
-      "ownerLogin": "IOTechnologies1995",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/357061035?v=4",
-      "description": "PC Version",
-      "repoUrl": "https://github.com/IOTechnologies1995/ZHD2-for-Windows",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-12-03T02:01:33Z",
-      "topics": [],
-      "isArchived": false,
-      "releases": [
-        {
-          "id": 467150493,
-          "tagName": "v1.0.0",
-          "title": "ZHD2 for Windows | Release 1.0",
-          "changelog": "# ZHD2 for Windows | Release 1.0\r\n\r\nDecember 2, 2026 · IO TechTronix\r\n\r\nAn independent tribute to the Zune experience.\r\n\r\n- Zune HD, Zune 30GB and Windows 8-inspired interfaces, with animated navigation and Living Artwork.\r\n- Local music and video libraries, native folder selection and persistent preferences.\r\n- Embedded and online music metadata, album artwork retrieval, progress and manual refresh.\r\n- Heritage screensavers, fullscreen (F11), and automatic screensaver suppression during video playback.\r\n- Spotify search links and branded missing-artwork placeholders.\r\n- Windows x64 and ARM64 installers.\r\n\r\nOnline metadata depends on available tags and catalog coverage. Spotify links open search results; internet radio is not included. This is an independent project, not affiliated with Microsoft or Spotify.\r\n\r\n> The Zune was released in 2006 with the hope of creating a ecosystem for likeminded music lovers. Unfortunately that idea was scrapped only five years later. This software was created to show that the love for that hope is still alive! #jointhesocial - IO TechTronix (2026)\r\n",
-          "isPrerelease": false,
-          "publishedAt": "2026-12-03T02:01:33Z",
-          "htmlUrl": "https://github.com/IOTechnologies1995/ZHD2-for-Windows/releases/tag/v1.0.0",
-          "apkAssets": []
-        }
-      ]
     },
     {
       "repoId": 1464521864,
