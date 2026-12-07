@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "IOTechnologies1995",
-  "syncedAtMillis": 1796674520492,
+  "syncedAtMillis": 1796678295249,
   "apps": [
     {
       "repoId": 1480107437,
@@ -384,7 +384,7 @@
       "description": "Slate Launcher",
       "repoUrl": "https://github.com/IOTechnologies1995/SL8-Launcher",
       "language": "Kotlin",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "updatedAt": "2026-12-05T10:08:12Z",
       "topics": [],
